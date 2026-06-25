@@ -1,7 +1,7 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2022-06-01
+pubDatetime: 2020-06-01
 title: Camping Buchungsplattform
 projectSlug: camping
 featured: false

@@ -1,7 +1,7 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2024-09-01
+pubDatetime: 2024-06-01
 title: Zentrale Druckplattform – führender Versicherungskonzern
 projectSlug: versicherung
 featured: true

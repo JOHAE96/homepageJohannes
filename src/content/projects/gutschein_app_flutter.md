@@ -1,10 +1,11 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2023-06-01
+pubDatetime: 2025-06-01
 title: Gutschein App
 projectSlug: flutter-gutschein-app
 featured: false
+projectPeriod: "06/2025 – 11/2025"
 ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 tags:
   - flutter

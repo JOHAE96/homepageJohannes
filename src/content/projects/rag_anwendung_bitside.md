@@ -1,7 +1,7 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2024-06-01
+pubDatetime: 2024-03-01
 title: Interne KI-Wissensdatenbank (RAG)
 projectSlug: ki-wissensdatenbank
 featured: true

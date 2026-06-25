@@ -1,11 +1,11 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2024-12-01
+pubDatetime: 2021-12-01
 title: Zentrale Lernplattform für 70.000+ Studierende
 projectSlug: fernuni
 featured: true
-projectPeriod: "01/2022 – 06/2024"
+projectPeriod: "11/2021 – 06/2024"
 clientType: "Enterprise-Kunde"
 role: "Frontend-Entwickler"
 result: "Microfrontend-basierte Lernplattform für tausende Studierende"

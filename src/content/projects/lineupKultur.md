@@ -1,11 +1,12 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2023-03-01
+pubDatetime: 2020-03-01
 title: Lineup Kultur
 projectSlug: lineupKultur
 featured: false
 role: "Full-Stack-Entwickler"
+projectPeriod: "03/2020 – 10/2021"
 result: "Terminplaner für Kulturveranstaltungen im Startup-Umfeld"
 ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 tags:

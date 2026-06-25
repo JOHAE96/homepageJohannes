@@ -1,7 +1,7 @@
 ---
 author: Johannes Häuser
 
-pubDatetime: 2023-01-01
+pubDatetime: 2020-01-01
 title: Hörsaalkino – Website & Planungstool
 projectSlug: hoersaalkino
 featured: false
