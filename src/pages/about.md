@@ -29,6 +29,26 @@ Ich arbeite remote, agil und pragmatisch. Klare Kommunikation, sauberer Code und
 
 Du bekommst strukturierte Ingenieurspraxis aus einem Enterprise-Beratungsumfeld – Clean Code, TDD, Code Reviews und agile Methoden – ohne den Overhead einer Agentur. Direkte Kommunikation, volle Verantwortung, nachvollziehbare Ergebnisse.
 
+## Vorträge & Community
+
+### Talks
+
+- **Vibecoding – Wie KI das Entwickeln neu definiert** · Jena AI Live, Jena digital · 18. Mai 2025  
+  Von ersten ChatGPT-Snippets bis hin zu produktiven KI-Workflows: Wie moderne Coding-Tools, strukturierte Guard Rails und Local AI die Entwicklung verändern – inklusive ehrlicher Einblicke zu Chancen, Grenzen und Learnings aus der Praxis.
+
+- **Retrieval-Augmented Generation in der Praxis** · JENA.AI #13, Jena digital · 25. Juni 2024  
+  Early-Adopter-Vortrag über RAG als die Technologie noch in den Kinderschuhen war.
+
+### Hackathons
+
+- **[Hack the Paradise 2026](https://smartcity.jena.de/smart-city-projekt/hack-paradise-2026)** · Jena — Mentor & Jurymitglied
+- **[Hack the Heritage](https://www.nucleus-jena.de/veranstaltung/hack-the-heritage/)** · Jena — Mentor
+
+## Werdegang
+
+- M.Sc. Informatik – Friedrich-Schiller-Universität Jena, 2022
+- B.Sc. Informatik – Friedrich-Schiller-Universität Jena, 2019
+
 ## Außerhalb der Arbeit
 
 - Brettspiele
