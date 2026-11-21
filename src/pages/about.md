@@ -59,7 +59,7 @@ Du bekommst strukturierte Ingenieurspraxis aus einem Enterprise-Beratungsumfeld 
 ## Außerhalb der Arbeit
 
 - Brettspiele
-- Filme & Serien (siehe [Hörsaalkino](/projects/hoersaalkino))
+- Filme & Serien (siehe [Hörsaalkino](https://www.hoersaalkino.de/))
 - 3D-Druck
 - FPV Drohnen
 - Fotografie
