@@ -40,7 +40,7 @@ Ein Video ist einer der wenigen Hebel, die wirklich differenzieren: Die meisten 
 ## Skript-Struktur
 
 ### Sekunde 0–10: Wer bin ich?
-> "Ich bin Johannes, Freelance-Entwickler mit Fokus auf moderne Web- und Mobile-Anwendungen."
+> "Ich bin Johannes, Freelance-Software-Engineer mit Fokus auf moderne KI- und Web- sowie Mobile-Anwendungen."
 
 Hook: sofort klar machen, wer spricht und was du machst.
 
@@ -51,7 +51,7 @@ Hook: sofort klar machen, wer spricht und was du machst.
 Keine Tech-Aufzählung. Sandra filtert nach Verhalten, nicht nach Frameworks.
 
 ### Sekunde 35–55: Warum ich?
-> "Was mich auszeichnet: Ich bringe Seniorität im Code und Pragmatismus im Prozess. Kein Overhead, kein Rätselraten — ich liefere."
+> "Was mich auszeichnet: Ich bringe Seniorität im Code und Pragmatismus im Prozess. Wenig Overhead."
 
 Optional: 1 konkreter Satz zum Kontext (z. B. "...zuletzt viel in der Versicherungs- und Finanzbranche").
 
