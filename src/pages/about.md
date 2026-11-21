@@ -44,6 +44,13 @@ Du bekommst strukturierte Ingenieurspraxis aus einem Enterprise-Beratungsumfeld 
 - **[Hack the Paradise 2026](https://smartcity.jena.de/smart-city-projekt/hack-paradise-2026)** · Jena — Mentor & Jurymitglied
 - **[Hack the Heritage](https://www.nucleus-jena.de/veranstaltung/hack-the-heritage/)** · Jena — Mentor
 
+## Zertifizierungen
+
+<a href="https://www.credly.com/badges/3cce6cd3-a9ab-4816-8d1d-8dc78de93b07/public_url" target="_blank" rel="noopener" class="flex items-center gap-4 no-underline">
+  <img src="/assets/aws-certified-solutions-architect-associate.png" alt="AWS Certified Solutions Architect – Associate Badge" class="m-0 w-24" width="96" height="96">
+  <span><strong>AWS Certified Solutions Architect – Associate</strong><br>Amazon Web Services · November 2026 · Nachweis auf Credly ↗</span>
+</a>
+
 ## Werdegang
 
 - M.Sc. Informatik – Friedrich-Schiller-Universität Jena, 2022
