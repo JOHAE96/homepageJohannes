@@ -3,8 +3,9 @@ author: Johannes Häuser
 
 pubDatetime: 2026-03-01
 title: "Vibecoding beratung"
-projectSlug: swipe-or-save
-featured: true
+projectSlug: vibecoding-beratung
+featured: false
+draft: true
 projectPeriod: "01/2026 – 02/2026"
 clientType: "Beratung / Prototyp"
 liveUrl: https://vrmoegen.netlify.app
@@ -13,5 +14,5 @@ tags:
   - ki-entwicklung
   - gamification
   - typescript
-description:
+description: "Entwurf – Beschreibung folgt."
 ---

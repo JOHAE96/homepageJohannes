@@ -61,10 +61,10 @@ npm run cz           # Commit with commitizen (conventional commits)
 ### Content Structure
 
 - **Projects**: Markdown files in `src/content/projects/`
-- **Content Collections**: Defined in [src/content/config.ts](src/content/config.ts), uses `blogSchema` from [src/content/_schemas.ts](src/content/_schemas.ts)
+- **Content Collections**: Defined in [src/content.config.ts](src/content.config.ts) (glob loader over `src/content/projects/`), uses `blogSchema` from [src/content/_schemas.ts](src/content/_schemas.ts)
 - **Schema**: Frontmatter includes `author`, `pubDatetime`, `title`, `projectSlug`, `featured`, `tags`, `ogImage`, `description`
 
-> **Note:** The schema and collection still reference "blog" internally — this is intentional. The schema is reused but content is adapted for projects.
+> **Note:** The schema is still named `blogSchema` internally — this is intentional. The schema is reused but content is adapted for projects.
 
 ### Routing & Pagination
 
@@ -77,7 +77,8 @@ TailwindCSS with custom "skin" tokens in [tailwind.config.cjs](tailwind.config.c
 ### Configuration
 
 - **Site config**: [src/config.ts](src/config.ts) — SITE metadata, LOCALE, LOGO_IMAGE, SOCIALS
-- **Astro config**: [astro.config.mjs](astro.config.mjs) — integrations (Tailwind, React, Sitemap), markdown plugins (remarkToc, remarkCollapse)
+- **Astro config**: [astro.config.mjs](astro.config.mjs) — integrations (React, Sitemap), Shiki config
+- **Tailwind**: v3 via PostCSS ([postcss.config.cjs](postcss.config.cjs)), not the deprecated `@astrojs/tailwind` integration
 
 ### React Components (interactive only)
 
