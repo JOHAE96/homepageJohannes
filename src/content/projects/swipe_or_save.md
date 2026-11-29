@@ -2,7 +2,7 @@
 author: Johannes Häuser
 
 pubDatetime: 2026-03-14
-title: '2. Platz – „Swipe or Save" Finanz-App'
+title: "2. Platz – „Swipe or Save“ Finanz-App"
 projectSlug: swipe-or-save
 featured: true
 projectPeriod: "2024 (48h)"
